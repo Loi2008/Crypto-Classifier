@@ -1,0 +1,10 @@
+pandas == 2.3.3
+requests == 2.32.5
+numpy == 2.3.4
+ta == 0.11.0
+xgboost == 3.1.1
+lightgbm == 4.6.0
+catboost == 1.2.8
+lstm == 0.1.0
+gru == 0.0.1rc39
+seaborn == 0.13.2
